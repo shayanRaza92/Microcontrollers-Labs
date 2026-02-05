@@ -1,0 +1,6 @@
+/home/administrator/Desktop/MCI_Lab02_Task_2/CMakeFiles/MCI_Lab02_Task_2.dir
+/home/administrator/Desktop/MCI_Lab02_Task_2/CMakeFiles/edit_cache.dir
+/home/administrator/Desktop/MCI_Lab02_Task_2/CMakeFiles/rebuild_cache.dir
+/home/administrator/Desktop/MCI_Lab02_Task_2/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir
+/home/administrator/Desktop/MCI_Lab02_Task_2/cmake/stm32cubemx/CMakeFiles/edit_cache.dir
+/home/administrator/Desktop/MCI_Lab02_Task_2/cmake/stm32cubemx/CMakeFiles/rebuild_cache.dir
